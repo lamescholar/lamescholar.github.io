@@ -26,7 +26,8 @@ LLAMA_CMD = [
     "-m", "LightOnOCR-2-1B-Q4_K_M.gguf",
     "--mmproj", "LightOnOCR-2-1B.mmproj-Q8_0.gguf",
     "-t", "4",
-    "--temp", "0"
+    "--temp", "0",
+    "--port", "8080"
 ]
 
 def wait_for_server(timeout: int = 60) -> bool:
