@@ -53,7 +53,7 @@ def ocr_image(image_path: str) -> str:
                 "content": [
                     {
                         "type": "text",
-                        "text": "Transcribe all text from this image exactly as written. Use LaTeX for math notation. Output only the text."
+                        "text": "Transcribe all text from this image exactly as written. Output only the text."
                     },
                     {
                         "type": "image_url",
