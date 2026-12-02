@@ -3,3 +3,45 @@
 ---
 
 @use "minima-dark";
+
+.pull-left,
+.pull-right {
+  width: 11rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: left;
+}
+
+.pull-left {
+  float: left;
+  margin: 1.4rem 2.5rem 1rem 0;
+}
+
+.pull-right {
+  float: right;
+  margin: 1.4rem 0 1rem 2.5rem;
+}
+
+@media (max-width: 600px) {
+  .pull-left,
+  .pull-right {
+    float: none;
+    display: block;
+    width: auto;
+    margin: 0 0 0.75rem 0;
+    text-align: left;
+  }
+}
+
+.big {
+  float: left;
+  font-size: 2.8em;
+  line-height: 0.8;
+  font-weight: 700;
+  margin: 0.15em 0.15em 0.05em 0;
+}
+
+.sc {
+  font-variant: small-caps;
+}
