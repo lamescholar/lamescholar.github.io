@@ -118,6 +118,8 @@ j - to cycle through subtitles<br>
 v - to toggle subtitles<br>
 Shift+F, Shift+G - to change the size of subtitles<br>
 Alt+=, Alt+-, Alt+Backspace - zoom in, zoom out, reset
+
+mpv-file-browser - <https://github.com/CogentRedTester/mpv-file-browser>
 <br><br>
 
 VLC (to play DVDs)
