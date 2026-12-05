@@ -12,7 +12,7 @@ The guides are tailored to Arch Linux, GNOME
 [Linux Notes](/linux/linux-notes)
 <br><br>
 
-[Chess](https://github.com/AndrewSpano/2d-chess-ocr)
+[Chess](/linux/chess)
 
 [DjVu](/linux/djvu)
 
