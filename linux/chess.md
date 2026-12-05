@@ -7,6 +7,10 @@ PyChess
 
 `sudo pacman -S pychess gtksourceview4`
 
+En Croissant
+
+`yay -S en-croissant-bin`
+
 2d-chess-ocr
 
 <https://github.com/AndrewSpano/2d-chess-ocr>
