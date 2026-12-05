@@ -285,17 +285,6 @@ Lutris (to install and play games)
 `sudo pacman -S lutris gamescope`
 <br><br>
 
-PyChess
-
-`sudo pacman -S pychess gtksourceview4`
-
-Chess games:
-
-<https://www.pgnmentor.com/files.html>
-
-<https://theweekinchess.com/>
-<br><br>
-
 You probably noticed that usually you can install a program by typing:
 
 `yay -S package`

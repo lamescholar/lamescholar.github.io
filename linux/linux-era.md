@@ -12,6 +12,8 @@ The guides are tailored to Arch Linux, GNOME
 [Linux Notes](/linux/linux-notes)
 <br><br>
 
+[Chess](https://github.com/AndrewSpano/2d-chess-ocr)
+
 [DjVu](/linux/djvu)
 
 [FB2](/linux/fb2)
