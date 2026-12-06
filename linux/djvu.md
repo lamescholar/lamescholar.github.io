@@ -21,6 +21,7 @@ sudo nano /usr/share/applications/scantailor-universal.desktop
 Add: env QT_SCREEN_SCALE_FACTORS=2.0
 
 Dark mode:
+qt5ct
 adwaita-qt5-git
 ```
 <br>
