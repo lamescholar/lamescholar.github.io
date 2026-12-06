@@ -188,7 +188,12 @@ WantedBy=suspend.target hibernate.target
 
 #### Qt scaling
 
-`Exec=env QT_FONT_DPI=120 QT_SCALE_FACTOR=1.5`
+`env QT_FONT_DPI=120 QT_SCALE_FACTOR=1.5`
+
+or
+
+
+`env QT_SCREEN_SCALE_FACTORS=2.0`
 <br><br>
 
 #### Shortcut to rewind 5s
