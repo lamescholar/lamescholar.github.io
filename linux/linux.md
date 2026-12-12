@@ -199,17 +199,6 @@ sudo rm okularApplication_*.desktop
 ```
 <br>
 
-djview (DjVu viewer)
-
-`sudo pacman -S djview`
-
-```
-mkdir -p ~/.local/share/applications
-cp /usr/share/applications/*djview*.desktop ~/.local/share/applications/
-sed -i 's/^Exec=/Exec=env QT_QPA_PLATFORM=xcb /' ~/.local/share/applications/*djview*.desktop
-```
-<br>
-
 Normcap (OCR)
 
 ```
