@@ -36,6 +36,7 @@ img {
 
 p, h1, h2, h3 {
     margin-left: 5px !important;
+    margin-right: 5px !important;
 }
 ```
 
