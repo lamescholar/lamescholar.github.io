@@ -34,8 +34,8 @@ img {
     object-fit: contain;
 }
 
-p {
-    padding-left: 5px !important; 
+p, h1, h2, h3 {
+    margin-left: 5px !important;
 }
 ```
 
