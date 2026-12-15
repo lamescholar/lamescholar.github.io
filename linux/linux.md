@@ -127,6 +127,17 @@ VLC (to play DVDs)
 `sudo pacman -S vlc vlc-plugins-all`
 <br><br>
 
+Jellyfin (to stream MKVs)
+
+```
+sudo pacman -S jellyfin-server jellyfin-web
+sudo systemctl enable --now jellyfin.service
+sudo systemctl start jellyfin.service
+```
+
+<http://localhost:8096/>
+<br><br>
+
 Fooyin (music player)
 
 `sudo pacman -S fooyin pipewire-alsa`
