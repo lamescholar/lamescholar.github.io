@@ -451,7 +451,7 @@ In the spirit of full disclosure, it's a combination of designs that I like:
 
 - GTK dark theme: rgb(34, 34, 38)
 
-- Font of <gorky.media>: Skolar Sans
+- Font of <https://gorky.media/>: Skolar Sans
 
 [theme.zip](/files/theme.zip)
 
