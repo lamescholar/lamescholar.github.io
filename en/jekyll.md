@@ -445,6 +445,14 @@ $ E_0 = mc^2 $
 
 #### My theme
 
+In the spirit of full disclosure, it's a combination of designs that I like:
+
+- Minima
+
+- GTK dark theme: rgb(34, 34, 38)
+
+- Font of <gorky.media>: Skolar Sans
+
 [theme.zip](/files/theme.zip)
 
 Also add:
