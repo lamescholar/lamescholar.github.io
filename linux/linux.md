@@ -83,6 +83,13 @@ ls -l /dev/vhba_ctl
 
 mpv (video player)
 
+`sudo pacman -S mpv`
+
+```
+mkdir -p ~/.config/mpv/script-opts
+echo 'windowcontrols_independent=no' >> ~/.config/mpv/script-opts/osc.conf
+```
+
 config file
 
 ```
@@ -120,12 +127,7 @@ Shift+F, Shift+G - to change the size of subtitles<br>
 Alt+=, Alt+-, Alt+Backspace - zoom in, zoom out, reset
 
 mpv-file-browser - <https://github.com/CogentRedTester/mpv-file-browser>
-
-```
-mkdir -p ~/.config/mpv/script-opts
-echo 'windowcontrols_independent=no' >> ~/.config/mpv/script-opts/osc.conf
-```
-<br>
+<br><br>
 
 VLC (to play DVDs)
 
