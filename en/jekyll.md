@@ -445,7 +445,7 @@ $ E_0 = mc^2 $
 
 #### My theme
 
-In the spirit of full disclosure, it's a combination of designs that I like:
+In the spirit of full disclosure, my theme is a combination of designs that I like:
 
 - Minima
 
