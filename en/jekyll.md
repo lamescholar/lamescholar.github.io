@@ -449,9 +449,9 @@ In the spirit of full disclosure, my theme is a combination of designs that I li
 
 - Minima
 
-- GTK dark theme: rgb(34, 34, 38)
+- GTK dark theme
 
-- Font of <https://gorky.media/>: Skolar Sans
+- Font of <https://gorky.media/>
 
 [theme.zip](/files/theme.zip)
 
