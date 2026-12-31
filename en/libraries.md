@@ -207,8 +207,8 @@ Join #ebooks on IRCHighway or #bookz on Undernet.
 
 Tor Browser:
 
-RuTracker - <http://torrentsru5dbmqszbdinnz7cjiubxsjngq52qij6ih3fmp3gn7hwqqd.onion/forum/index.php>
-
-Library Genesis - <http://libgenfrialc7tguyjywa36vtrdcplwpxaw43h6o63dmmwhvavo5rqqd.onion/search.html>
+Z-Library - <http://loginzlib2vrak5zzpcocc3ouizykn6k5qecgj2tzlnab5wcbqhembyd.onion/>
 
 Flibusta - <http://flibustaongezhld6dibs2dps6vm4nvqg2kp7vgowbu76tzopgnhazqd.onion/a>
+
+MECW - <http://www.marxists3va6eopxoeiegih3iyex2zg3tmace7afbxjqlabmranzjjad.onion/archive/marx/works/cw/index.htm>
