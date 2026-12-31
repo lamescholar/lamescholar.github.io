@@ -6,7 +6,7 @@ title: PDF/DjVu bookmarks
 
 Sadly, Wine renders PDF & Djvu Bookmarker poorly.
 
-Here's my reimplementation based on cpdf and djvused:
+Here's my app for Linux based on cpdf and djvused:
 <br><br>
 
 <https://github.com/lamescholar/PDF-DjVu-Outliner>
