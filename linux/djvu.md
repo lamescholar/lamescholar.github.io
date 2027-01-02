@@ -81,6 +81,36 @@ djvm -c "$OUT_NAME" "$TEMP_DIR"/*.combined.djvu
 rm -rf "$TEMP_DIR"
 echo "Done."
 ```
+
+or
+
+djvu-imager-qt
+
+```
+sudo pacman -S --needed base-devel git cmake qt5-base qt5-tools djvulibre
+yay -S freeimage
+```
+
+```
+git clone https://github.com/trufanov-nok/c44-freeimage
+cd c44-freeimage
+rm -rf djvulibre
+git clone --depth 1 https://github.com/barak/djvulibre djvulibre
+sed -i 's|\${libdjvu}JB2EncodeCodec.cpp||' CMakeLists.txt
+cmake -B build
+cmake --build build
+sudo install -Dm755 build/c44-fi /usr/local/bin/c44-fi
+cd ..
+```
+
+```
+git clone https://github.com/trufanov-nok/djvu-imager-qt
+cd djvu-imager-qt
+sed -i 's|^    w\.show();|    QSettings s("djvu-imager-qt", "window");\n    w.resize(1000, 700);\n    w.restoreGeometry(s.value("geometry").toByteArray());\n    w.show();|; s|^    return a\.exec();|    const int code = a.exec();\n    s.setValue("geometry", w.saveGeometry());\n    return code;|' src/main.cpp
+cmake -B build -DCMAKE_INSTALL_PREFIX=/usr
+cmake --build build
+sudo cmake --install build
+```
 <br>
 
 3) FineReader 15 -- OCR
